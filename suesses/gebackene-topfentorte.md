@@ -2,6 +2,8 @@
 
 Ursprünglich: <https://www.backenmitchristina.at/rezepte/gebackene-topfentorte/>
 
+Form: 24 cm Durchmesser (wir haben eine 26er, vl noch einmal Mengen anpassen)
+
 Teig:
 
 * 150g glattes Dinkelmehl
