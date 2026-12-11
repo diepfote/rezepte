@@ -1,0 +1,15 @@
+[project]
+site_name = "Rezepte"
+site_description = "Rezepte"
+site_author = "Florian Sorko"
+site_dir = "site"
+docs_dir = "docs"
+
+[project.theme]
+variant = "modern"
+language = "en"
+features = [
+  "search.highlight",
+  "search.suggest",
+  "search.share",
+]
